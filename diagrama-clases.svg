@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#2b2b2b" />
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #2b2b2b; stroke-width: 1.5; }
+      .title { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; fill: #111; }
+      .attr { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #111; }
+      .rel { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #111; }
+      .note { fill: #fff9c4; stroke: #bdb76b; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <!-- Universidad -->
+  <g id="Universidad">
+    <rect class="box" x="40" y="40" width="240" height="120" rx="6" ry="6" />
+    <line x1="40" y1="70" x2="280" y2="70" stroke="#2b2b2b" />
+    <text class="title" x="50" y="62">Universidad</text>
+    <text class="attr" x="50" y="92">+nombre: string</text>
+  </g>
+
+  <!-- ReclutamientoCampus -->
+  <g id="ReclutamientoCampus">
+    <rect class="box" x="360" y="40" width="240" height="120" rx="6" ry="6" />
+    <line x1="360" y1="70" x2="600" y2="70" stroke="#2b2b2b" />
+    <text class="title" x="370" y="62">ReclutamientoCampus</text>
+    <text class="attr" x="370" y="92">+anio: int</text>
+  </g>
+
+  <!-- Empresa -->
+  <g id="Empresa">
+    <rect class="box" x="680" y="40" width="240" height="120" rx="6" ry="6" />
+    <line x1="680" y1="70" x2="920" y2="70" stroke="#2b2b2b" />
+    <text class="title" x="690" y="62">Empresa</text>
+    <text class="attr" x="690" y="92">+nombre: string</text>
+    <text class="attr" x="690" y="112">+campo: string</text>
+  </g>
+
+  <!-- HRContacto -->
+  <g id="HRContacto">
+    <rect class="box" x="1000" y="40" width="240" height="120" rx="6" ry="6" />
+    <line x1="1000" y1="70" x2="1240" y2="70" stroke="#2b2b2b" />
+    <text class="title" x="1010" y="62">HRContacto</text>
+    <text class="attr" x="1010" y="92">+nombre: string</text>
+    <text class="attr" x="1010" y="112">+telefono: string</text>
+    <text class="attr" x="1010" y="132">+email: string</text>
+  </g>
+
+  <!-- Curso -->
+  <g id="Curso">
+    <rect class="box" x="40" y="240" width="240" height="120" rx="6" ry="6" />
+    <line x1="40" y1="270" x2="280" y2="270" stroke="#2b2b2b" />
+    <text class="title" x="50" y="262">Curso</text>
+    <text class="attr" x="50" y="292">+nombre: string</text>
+  </g>
+
+  <!-- Estudiante -->
+  <g id="Estudiante">
+    <rect class="box" x="360" y="240" width="240" height="120" rx="6" ry="6" />
+    <line x1="360" y1="270" x2="600" y2="270" stroke="#2b2b2b" />
+    <text class="title" x="370" y="262">Estudiante</text>
+    <text class="attr" x="370" y="292">+nombre: string</text>
+    <text class="attr" x="370" y="312">+matricula: string</text>
+    <text class="attr" x="370" y="332">+proyectosCompletados: int</text>
+  </g>
+
+  <!-- VisitaCampus -->
+  <g id="VisitaCampus">
+    <rect class="box" x="680" y="240" width="240" height="120" rx="6" ry="6" />
+    <line x1="680" y1="270" x2="920" y2="270" stroke="#2b2b2b" />
+    <text class="title" x="690" y="262">VisitaCampus</text>
+    <text class="attr" x="690" y="292">+fecha: date</text>
+  </g>
+
+  <!-- Proyecto -->
+  <g id="Proyecto">
+    <rect class="box" x="360" y="440" width="240" height="140" rx="6" ry="6" />
+    <line x1="360" y1="470" x2="600" y2="470" stroke="#2b2b2b" />
+    <text class="title" x="370" y="462">Proyecto</text>
+    <text class="attr" x="370" y="492">+titulo: string</text>
+    <text class="attr" x="370" y="512">+mentor: string</text>
+    <text class="attr" x="370" y="532">+duracion: string</text>
+    <text class="attr" x="370" y="552">+tecnologia: string</text>
+    <text class="attr" x="370" y="572">+calificacion: string</text>
+  </g>
+
+  <!-- Nota -->
+  <g id="Nota">
+    <rect class="note" x="360" y="170" width="240" height="40" rx="4" ry="4" />
+    <text class="rel" x="370" y="195">Max 3 empresas por campo</text>
+  </g>
+
+  <!-- Relaciones -->
+  <line x1="280" y1="100" x2="360" y2="100" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="300" y="92">organiza</text>
+
+  <line x1="160" y1="160" x2="160" y2="240" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="170" y="210">ofrece</text>
+
+  <line x1="600" y1="100" x2="680" y2="100" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="620" y="92">invita</text>
+
+  <line x1="920" y1="100" x2="1000" y2="100" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="940" y="92">tiene</text>
+
+  <line x1="480" y1="160" x2="160" y2="240" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="300" y="190">enfoca</text>
+
+  <line x1="280" y1="300" x2="360" y2="300" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="300" y="292">inscribe</text>
+
+  <line x1="480" y1="360" x2="480" y2="440" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="490" y="410">completa</text>
+
+  <line x1="800" y1="160" x2="800" y2="240" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="810" y="210">realiza</text>
+
+  <line x1="480" y1="160" x2="800" y2="240" stroke="#2b2b2b" marker-end="url(#arrow)" />
+  <text class="rel" x="620" y="200">agenda</text>
+</svg>
