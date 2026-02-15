@@ -1,0 +1,133 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1839 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 780 Td
+(TinyScrapper Interview Cheat Sheet \(2 min review\)) Tj
+T*
+(-------------------------------------------------) Tj
+T*
+(Core idea:) Tj
+T*
+(- Instance starts scraping automatically.) Tj
+T*
+(- EventEmitter publishes lifecycle states.) Tj
+T*
+() Tj
+T*
+(Why EventEmitter:) Tj
+T*
+(- Multiple states \(started, success, error, timeout\).) Tj
+T*
+(- Decouples scraper from consumer logic.) Tj
+T*
+() Tj
+T*
+(Lifecycle:) Tj
+T*
+(1\) Validate URL with new URL\(\).) Tj
+T*
+(2\) Emit scrapeStarted.) Tj
+T*
+(3\) Pick http/https and request.) Tj
+T*
+(4\) Collect HTML chunks -> string.) Tj
+T*
+(5\) Parse OG meta tags.) Tj
+T*
+(6\) Emit scrapeSuccess with ogData JSON.) Tj
+T*
+() Tj
+T*
+(Events:) Tj
+T*
+(- scrapeStarted: request begins.) Tj
+T*
+(- scrapeSuccess: ogData {title, image, description}.) Tj
+T*
+(- error: invalid URL, network error, bad status.) Tj
+T*
+(- timeout: exceeds timeout \(default 2000ms\).) Tj
+T*
+() Tj
+T*
+(No duplicate events:) Tj
+T*
+(- finished flag / finishOnce wrapper.) Tj
+T*
+(- Only one terminal event fires.) Tj
+T*
+() Tj
+T*
+(Timeout handling:) Tj
+T*
+(- setTimeout + req.destroy\(\) + emit timeout.) Tj
+T*
+(- clear timer on success/error.) Tj
+T*
+() Tj
+T*
+(Parsing:) Tj
+T*
+(- Find <meta> tags, read property/name + content.) Tj
+T*
+(- Map og:title/image/description to JSON fields.) Tj
+T*
+() Tj
+T*
+(Limitations:) Tj
+T*
+(- Regex parsing is fragile.) Tj
+T*
+(- SPA pages may not include OG tags in HTML.) Tj
+T*
+() Tj
+T*
+(Improvements:) Tj
+T*
+(- Use cheerio/jsdom; follow redirects.) Tj
+T*
+(- Retries + backoff, validate content-type.) Tj
+T*
+(- Use headless browser for JS-rendered tags.) Tj
+T*
+() Tj
+T*
+(Soundbite:) Tj
+T*
+(I used EventEmitter to emit each state without coupling.) Tj
+T*
+(The instance starts itself, validates input, fetches HTML,) Tj
+T*
+(extracts OG tags, and emits success/error/timeout.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002131 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2201
+%%EOF
